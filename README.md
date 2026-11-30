@@ -12,6 +12,7 @@
 
 ## 🎥 Demonstração em Tempo Real
 > Arraste aqui o seu arquivo de vídeo `.mp4` — o GitHub cria o player automaticamente nesta posição.
+https://github.com/Arthur678/EndpointGuard-Admin-Center/releases/download/v1.0.0/EndpointGuardAdminCenter-DuckDuckGo2026-11-3020-35-59.mp4
 
 ---
 
