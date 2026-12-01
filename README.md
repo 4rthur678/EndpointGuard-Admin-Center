@@ -11,7 +11,6 @@
 ---
 
 ## 🎥 Demonstração em Tempo Real
-> Arraste aqui o seu arquivo de vídeo `.mp4` — o GitHub cria o player automaticamente nesta posição.
 
 
 
