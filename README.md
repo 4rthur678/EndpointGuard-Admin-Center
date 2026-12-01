@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ EndpointGuard Admin Center + EDR
+# 🛡️ EndpointGuard Admin Center
 
 **Plataforma Local de Gestão de Endpoints, Hardening Windows 11 & Monitoramento Defensivo (SOC)**
 
